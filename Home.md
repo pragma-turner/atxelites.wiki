@@ -1,3 +1,6 @@
 Welcome to the atxelites wiki!
 
-[Quests](https://github.com/pragma-turner/atxelites/wiki/Quest-List)
+## Navigation
+Quests | Other
+-------|------
+[Quests](https://github.com/pragma-turner/atxelites/wiki/Quest-List) | N/A
