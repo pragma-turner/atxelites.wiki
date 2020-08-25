@@ -1,0 +1,5 @@
+## Allies
+
+## Neutral
+
+## Enemies
